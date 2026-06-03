@@ -1,0 +1,102 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+develop-eggs/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Unit test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+
+# Virtual environments
+venv/
+ENV/
+.env/
+.venv/
+env/
+
+# Pyright / PEP 582
+__pypackages__/
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Database
+*.sqlite3
+*.db
+
+# Jupyter
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+*.code-workspace
+
+# IDEs
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+pnpm-lock.yaml
+package-lock.json
+
+# Frontend build folders
+frontend/dist/
+frontend/build/
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# dotenv
+.env
+.env.*.local
+.env.local
+
+# Docker
+docker-compose.override.yml
+Dockerfile
+
+# Coverage and reports
+coverage/
+
+# Misc
+*.pyc
+*.pyo
+*~
+
+# Local scripts
+/scripts/local

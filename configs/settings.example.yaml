@@ -1,0 +1,52 @@
+ollama:
+  base_url: "http://localhost:11434"
+  llm_model: "llama3"
+  embed_model: "nomic-embed-text"
+  temperature: 0.0
+  num_ctx: 4096
+  timeout: 120
+
+qdrant:
+  host: "localhost"
+  port: 6333
+  collection_name: "documents"
+  vector_size: 768          # nomic-embed-text output dim
+
+redis:
+  host: "localhost"
+  port: 6379
+  db: 0
+  cache_ttl: 3600           # 1 hour query cache
+
+ingestion:
+  chunk_size: 512
+  chunk_overlap: 64
+  batch_size: 32            # embed N chunks per batch
+  supported_extensions:
+    - ".pdf"
+    - ".txt"
+    - ".docx"
+    - ".md"
+
+retrieval:
+  top_k: 10                 # fetch from vector store
+  rerank_top_k: 4           # keep after reranking
+  similarity_threshold: 0.45
+  enable_hybrid: true       # BM25 + dense fusion
+  enable_reranker: true
+
+api:
+  host: "0.0.0.0"
+  port: 8000
+  allowed_origins:
+    - "http://localhost:3000"
+  rate_limit: "30/minute"
+
+auth:
+  secret_key: "CHANGE_THIS_TO_A_STRONG_SECRET_IN_PRODUCTION"
+  algorithm: "HS256"
+  access_token_expire_minutes: 60
+
+logging:
+  level: "INFO"
+  format: "json"            # json | text
